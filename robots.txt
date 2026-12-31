@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fuentesbrian94.github.io/sunday-cookies-simple/sitemap.xml
